@@ -396,3 +396,5 @@ To enforce consistency of the proposal deposits and processing fees (which were 
 
 ![Goodbye](https://cdn.discordapp.com/attachments/583914506389028865/636359193154289687/image0.jpg)
 [Goodbye](https://cdn.discordapp.com/attachments/583914506389028865/636359193154289687/image0.jpg)
+<br>## Welcome to Moloch Guilds<br>MolochDAO's guilds enable focused sub-DAOs—new contributors, start with the Summoner tutorial for your first guild kick. Tip: Use Ragequit for exit! <br>
+
